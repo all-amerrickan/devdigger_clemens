@@ -267,7 +267,7 @@ export class WebScraperService extends EventEmitter {
   }
 
   // Fallback scraping method using axios and cheerio
-  private async scrapeUrlWithAxios(url: string): Promise<ScrapedContent> {
+  public async scrapeUrlWithAxios(url: string): Promise<ScrapedContent> {
     try {
       const response = await axios.get(url, {
         headers: {

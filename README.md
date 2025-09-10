@@ -273,8 +273,16 @@ DevDigger/
 
 ### Running Tests
 
+The test suite uses [Vitest](https://vitest.dev/) and can be run with the following command:
+
 ```bash
-npm run test         # Run test suite
+npm test
+```
+
+This will run all the tests for the CLI and core services, and generate a coverage report.
+
+Other checks:
+```bash
 npm run typecheck    # TypeScript type checking
 npm run lint         # ESLint checks
 ```

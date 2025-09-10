@@ -11,7 +11,7 @@ const os = require('os');
 const { program } = require('commander');
 
 // Database path
-const DB_PATH = path.join(
+const DB_PATH = process.env.DEVDIGGER_DB_PATH || path.join(
   os.homedir(),
   'Library',
   'Application Support',
